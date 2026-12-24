@@ -1,8 +1,8 @@
 # My Cloud & DevOps Journey — Jan 2027
 ## About Me
-- **Name:** Bologino
+- **Name:** Mobolaji
 - **Location / Timezone:** UK, GMT
-- **Why Cloud & DevOps:** To build a secure robust production-ready apps.
+- **Why Cloud & DevOps:** To build secure robust production-ready apps.
 - **2027 Goal:** Land a role in DevOps Engineering.
 ## Pre-Orientation Toolkit Check
 - Git: (paste output of `git --version`)
